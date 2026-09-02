@@ -3,7 +3,7 @@ data_list = [7, 14, 22, 35, 48, 51, 69, 72, 85, 99, 103, 115]
 target_1 = 72
 target_2 = 50
 
-data_list = sort(data_list)
+data_list.sort()
 
 head = 0
 tail = len(data_list)
@@ -17,4 +17,3 @@ while True:
         print(f"target_1's index is {mid}")
         break
     if data_list[mid] > target_1:
-        
